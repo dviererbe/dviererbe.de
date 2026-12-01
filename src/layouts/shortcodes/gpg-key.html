@@ -1,4 +1,4 @@
-{{ $key := index (index .Site.Data "gpg-keys") (.Get "keyid") }}
+{{ $key := index (index hugo.Data "gpg-keys") (.Get "keyid") }}
 
 <div id="gpg-key-{{ $key.id }}" class="gpg-key-summary"> 
     <div class="gpg-key-id">{{ $key.algorithm }} / {{ $key.id }}</div>

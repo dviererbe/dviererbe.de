@@ -1,6 +1,6 @@
 <div class='header'>
   <a class="header-logo" href="{{ .Site.Home.RelPermalink }}">
-    {{ $owner := index .Site.Data.authors .Site.Params.owner }}
+    {{ $owner := index hugo.Data.authors .Site.Params.owner }}
     <div class="author author-large">
       <img width="50" class="author-image" src="{{ $owner.image | relURL }}" alt="{{ $owner.name }}" />
       <span class="author-name">{{ $owner.name }}</span>

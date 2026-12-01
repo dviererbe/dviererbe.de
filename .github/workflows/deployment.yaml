@@ -87,13 +87,6 @@ jobs:
             git fetch --unshallow
           fi
 
-      - name: Initialize Git submodules
-        run: |
-          if [[ -f .gitmodules ]]; then
-            echo "Initializing Git submodules..."
-            git submodule update --init --recursive
-          fi
-
       - name: Cache restore
         id: cache-restore
         uses: actions/cache/restore@v6
