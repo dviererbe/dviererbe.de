@@ -1,9 +1,14 @@
 {
-  "baseUrl": "https://www.dviererbe.de/",
+  "baseUrl": "https://dviererbe.de/",
   "languageCode": "en-us",
   "theme": "hugo-winston-theme",
   "enableEmoji": true,
   "title": "Dominik Viererbe (@dviererbe)",
+  "caches": {
+    "images": {
+      "dir": ":cacheDir/images"
+    }
+  },
   "params": {
     "showAuthorOnPosts": true,
     "showIntroContentOnHomepage": true,
